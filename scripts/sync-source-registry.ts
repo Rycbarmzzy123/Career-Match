@@ -1,0 +1,23 @@
+/** Offline transfer of actual COVERAGE/LEG evidence, never a source-discovery crawler. */
+import {readFileSync,writeFileSync,readdirSync,renameSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {resolve} from "node:path";
+import {METADATA_FIELDS,validateRegistry} from "../src/lib/server/public-registry";
+import type {SourceRegistration} from "../src/lib/public-jobs";
+const root=resolve(".."),read=(path:string)=>JSON.parse(readFileSync(resolve(root,path),"utf8").replace(/^\uFEFF/,""));
+const batchDirectory="evidence/data/COVERAGE-005_2026-10-22/batches",latest=readdirSync(resolve(root,batchDirectory)).filter(name=>/^ready-\d{3}\.json$/.test(name)).sort().at(-1)??"first-ready.json";
+const policyPath="evidence/legal/LEG-008_2026-10-22/source-policy.json",coveragePath=`${batchDirectory}/${latest}`,policyText=readFileSync(resolve(root,policyPath),"utf8"),policy=JSON.parse(policyText.replace(/^\uFEFF/,"")),coverage=read(coveragePath),legacy=JSON.parse(readFileSync("config/boards.json","utf8")).boards;
+const rows:SourceRegistration[]=legacy.map((row:{token:string;company:string})=>({source_id:`greenhouse:global:${row.token}`,ats:"greenhouse",instance:"global",slug:row.token,employer_id:`employer:${row.token}`,employer_name:row.company,official_identity_urls:[`https://job-boards.greenhouse.io/${row.token}`],identity_checked_at:"2026-10-18T13:10:24.847Z",seed_version:"existing-five-board-project-baseline",seed_license:"Existing first-party board identity; LEG008 private metadata disposition",use_status:"private_metadata_allowed",allowed_fields:METADATA_FIELDS,enabled:true,policy_evidence:policyPath+"#greenhouse:global:"+row.token,approved_job_hosts:[],refresh_seconds:900,retention_seconds:86400}));
+for(const candidate of coverage.sources){
+  if(rows.some(s=>s.slug===candidate.slug)||!candidate.identity_verified||!candidate.metadata_qualified)continue;
+  const disposition=policy.source_policies.find((s:{source_id:string})=>s.source_id===candidate.source_id),enabled=disposition?.recommended_metadata_integration===true&&disposition?.disposition?.startsWith("allow_scoped");
+  const urls=candidate.official_identity_evidence.map((e:{url:string})=>e.url);
+  // Navigation only, never an alternate data-fetch endpoint: exact observed first-party host.
+  const approvedHosts=[...new Set<string>(urls.map((url:string)=>new URL(url).hostname))].filter(host=>!host.endsWith("greenhouse.io"));
+  rows.push({source_id:candidate.source_id,ats:"greenhouse",instance:"global",slug:candidate.slug,employer_id:candidate.employer_id,employer_name:candidate.employer_name,official_identity_urls:[...new Set<string>(urls)],identity_checked_at:candidate.checked_at,seed_version:candidate.seed?.version??"first-party-verified",seed_license:candidate.seed?.licence??"First-party identity evidence; separate field disposition",use_status:enabled?"private_metadata_allowed":"hold",allowed_fields:METADATA_FIELDS,enabled,policy_evidence:policyPath+"#"+candidate.source_id,approved_job_hosts:approvedHosts,refresh_seconds:900,retention_seconds:86400});
+}
+for(const row of rows){const disposition=policy.source_policies.find((p:{source_id:string})=>p.source_id===row.source_id);if(disposition?.employer_id)row.employer_id=disposition.employer_id;row.identity_method=disposition?.identity_admission?.type??(row.seed_version==="existing-five-board-project-baseline"?"existing_registered_board; private metadata caveats retained":"see COVERAGE evidence; no direct-chain assertion");row.identity_admission_evidence=disposition?.identity_admission?.evidence_path?[disposition.identity_admission.evidence_path]:[coveragePath];}
+validateRegistry(rows);
+writeFileSync("config/source-registry.json.tmp",JSON.stringify({version:1,generated_at:new Date().toISOString(),private_engineering_only:true,policy_version:policy.policy_version,policy_sha256:createHash("sha256").update(policyText).digest("hex"),coverage_evidence:coveragePath,seed_attribution:"LastRound AI; pinned CC BY 4.0 directory: https://github.com/fyrosofttech/lastroundai-hiring-data/tree/2816bfadd65b7bbec23701dd036bcc7496c729db/ats-directory ; publisher links https://lastroundai.com/blog/greenhouse-lever-job-board-api-salary and https://lastroundai.com/blog/salary-transparency-study-2026 ; modified: filtered/verified registry, no JD licence inferred",sources:rows},null,2)+"\n");
+renameSync("config/source-registry.json.tmp","config/source-registry.json");
+console.log(JSON.stringify({registered:rows.length,enabled:rows.filter(s=>s.enabled).length,held:rows.filter(s=>!s.enabled).map(s=>s.slug),integrated_by_this_script:0}));

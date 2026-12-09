@@ -1,0 +1,28 @@
+/** Local compression/hash audit only; no page read or device/network benchmark. */
+import {readFileSync,readdirSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {gzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const folder='../evidence/engineering/ENG-010_2026-10-18/';
+const walk=path=>readdirSync(path,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(join(path,e.name)):[join(path,e.name)]);
+const inspect=file=>{const bytes=readFileSync(file);return{file,raw:bytes.length,gzip:gzipSync(bytes,{level:9}).length,sha256:createHash('sha256').update(bytes).digest('hex')};};
+const inventory=dir=>walk(dir+'/static').filter(f=>/\.(?:js|css|svg)$/.test(f)).map(inspect);
+const sum=(files,key)=>files.reduce((n,f)=>n+f[key],0);
+const path=f=>f.file.replace(/^\.next-eng\d+[\\/]/,'').replaceAll('\\','/');
+const compare=(before,after)=>{const names=new Set(before.map(path)),changed=after.filter(f=>!names.has(path(f)));return {before:{files:before.length,raw:sum(before,'raw'),gzip:sum(before,'gzip')},after:{files:after.length,raw:sum(after,'raw'),gzip:sum(after,'gzip')},net_inventory_increase:{raw:sum(after,'raw')-sum(before,'raw'),gzip:sum(after,'gzip')-sum(before,'gzip')},new_or_renamed_assets:{files:changed.length,raw:sum(changed,'raw'),gzip:sum(changed,'gzip'),paths:changed.map(path)}};};
+const baseline=inventory('.next-eng006'),previous=inventory('.next-eng009'),after=inventory('.next-eng010');
+const total=compare(baseline,after),correction=compare(previous,after);
+const before=JSON.parse(readFileSync(folder+'before.json','utf8')).files;
+const changedFiles=['src/lib/map-camera.ts','src/lib/map-camera.test.ts','src/components/geographic-city-map.tsx','src/components/geographic-city-map.test.ts','src/components/city-heatmap.tsx','src/app/globals.css','package.json','README.md','scripts/verify-map-navigation.ts','scripts/measure-map-correction.mjs','tsconfig.json','next-env.d.ts'];
+const protectedFiles=before.filter(f=>f.protected_unchanged||['src/lib/geographic-cities.ts','src/data/city-reference-v1.json','src/data/maps/ne-land-110m-9e0729ee.svg','src/components/geographic-map-loader.tsx','src/data/maps/ATTRIBUTION.md'].includes(f.file));
+for(const entry of protectedFiles)assert.equal(inspect(entry.file).sha256,entry.sha256,'Protected file changed: '+entry.file);
+const svg=after.filter(f=>f.file.endsWith('.svg'));assert.equal(svg.length,1);assert.equal(svg[0].sha256,inspect('src/data/maps/ne-land-110m-9e0729ee.svg').sha256);
+const registry=inspect('src/data/city-reference-v1.json'),chunks=after.filter(f=>f.file.endsWith('.js')&&readFileSync(f.file,'utf8').includes('geo-city-point'));
+assert.ok(chunks.length);
+const budgets={combined_changed_asset_gzip_max:100*1024,combined_changed_asset_gzip_pass:total.new_or_renamed_assets.gzip<=100*1024,combined_changed_asset_raw_max:0.5*1024*1024,combined_changed_asset_raw_pass:total.new_or_renamed_assets.raw<0.5*1024*1024,registry_raw_max:20*1024,registry_raw_pass:registry.raw<=20*1024};
+const result={checked_at_utc:new Date().toISOString(),method:'Per-file local gzip9 and raw bytes. Complete relative emitted paths include build-ID/name churn. Conservative whole-build changed inventory, not route HTTP transfer, actual browser/device memory, GPU, FPS or load time.',builds:Object.fromEntries(['006','009','010'].map(n=>[n,readFileSync('.next-eng'+n+'/BUILD_ID','utf8').trim()])),combined_against_ENG006:total,correction_against_ENG009:correction,registry,svg:svg[0],interaction_chunks:chunks,budgets,protected_hashes_unchanged:protectedFiles.length,no_new_runtime_dependency:true,external_map_or_geocoder_calls:'0 by source audit, not observed browser traffic',actual_browser_status:'BLOCKED existing origin denial',human_acceptance:'pending'};
+writeFileSync(folder+'resources.json',JSON.stringify(result,null,2));
+writeFileSync(folder+'source-hashes.json',JSON.stringify([...changedFiles.map(file=>({...inspect(file),protected_unchanged:false})),...protectedFiles.map(entry=>({...inspect(entry.file),protected_unchanged:true}))],null,2));
+console.log(JSON.stringify({builds:result.builds,combined:total.new_or_renamed_assets,correction:correction.new_or_renamed_assets,net_correction:correction.net_inventory_increase,budgets,protected_files:protectedFiles.length},null,2));
+assert.ok(Object.entries(budgets).filter(([k])=>k.endsWith('_pass')).every(([,v])=>v),'Measured budget exceeded; retain evidence and review smallest reduction');

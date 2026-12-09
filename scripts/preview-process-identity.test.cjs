@@ -1,0 +1,12 @@
+const test=require('node:test'),assert=require('node:assert/strict');
+const {sameEpoch,startupLockState}=require('./preview-process-identity.cjs');
+const script='C:\\SYNTHETIC\\CareerMatch\\web\\scripts\\start-local-preview.cjs';
+const record={pid:123,started_at:'2026-10-26T08:00:01.000Z'};
+const owner={command_line:`node "${script}" --json`,created_at:'2026-10-26T08:00:00.000Z'};
+test('A real concurrent launcher retains its startup lock',()=>assert.equal(startupLockState(record,owner,script),'active'));
+test('An unrelated live PID cannot indefinitely own a residual project lock',()=>assert.equal(startupLockState(record,{...owner,command_line:'node unrelated.cjs'},script),'stale'));
+test('Reused PID with the same script but a different creation time is stale',()=>assert.equal(startupLockState(record,{...owner,created_at:'2026-10-26T09:00:00.000Z'},script),'stale'));
+test('Exited owner permits stale-lock recovery',()=>assert.equal(startupLockState(record,null,script),'stale'));
+test('An inspection failure preserves the lock instead of starting concurrently',()=>assert.equal(startupLockState(record,undefined,script),'unknown'));
+test('A current runtime matches its process epoch and a reused runtime PID does not',()=>{assert.equal(sameEpoch(record,owner),true);assert.equal(sameEpoch(record,{...owner,created_at:'2026-10-26T09:00:00.000Z'}),false);});
+test('Invalid timestamps cannot establish a process identity',()=>assert.equal(sameEpoch({started_at:'invalid'},owner),false));
