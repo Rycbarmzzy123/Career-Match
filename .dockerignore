@@ -1,0 +1,16 @@
+node_modules
+.next
+.next-*
+.env
+.env.*
+!.env.test-release.example
+.local-*
+.public-jobs*
+public/models
+public/ai/transformers.min.js
+public/ai/ort-wasm-*
+public/maplibre
+public/parsers/pdf.worker.mjs
+public/parsers/mammoth.browser.min.js
+*.tsbuildinfo
+*.mp4

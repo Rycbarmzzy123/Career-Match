@@ -1,0 +1,7 @@
+packages:
+  - .
+allowBuilds:
+  esbuild: true
+  # Only downloads optional CUDA/GPU binaries; the CPU runtime ships in the package.
+  onnxruntime-node: false
+  protobufjs: false

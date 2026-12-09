@@ -1,0 +1,36 @@
+node_modules/
+.next/
+.next-*/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+data/seed_processed.json
+.npm-cache/
+.pnpm-store/
+.local-preview/
+
+.local-jobs/
+.public-jobs/
+.public-jobs-staging/
+
+# Self-hosted basemap archives (regenerate with go-pmtiles; see maps-data/README.md)
+maps-data/*.pmtiles
+public/maplibre/
+
+# Embedding model weights (fetch with: node scripts/fetch-model.mjs)
+public/models/
+public/ai/transformers.min.js
+public/ai/ort-wasm-*
+
+# Public source repository: private configuration and local artifacts
+.env*
+!.env*.example
+.runtime/
+data/private/
+*.mp4
+*.mov
+*.webm
+*.tgz
+*.zip
+*.log

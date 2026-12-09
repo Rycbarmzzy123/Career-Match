@@ -1,0 +1,29 @@
+# App + Caddy (automatic HTTPS). Settings come from .env (copy .env.test-release.example).
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      CAREERMATCH_PUBLIC_FEED_STORE: /data/jobs
+    volumes:
+      - jobs:/data/jobs
+    expose:
+      - "3003"
+  caddy:
+    image: caddy:2.10.2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    env_file: .env
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+volumes:
+  jobs:
+  caddy_data:
+  caddy_config:
