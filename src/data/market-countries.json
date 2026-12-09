@@ -1,0 +1,118 @@
+{
+  "version": "2026-10-21.1",
+  "source": "docs/boss/GEOGRAPHIC_SCOPE_2026-10-19.json",
+  "countries": [
+    {
+      "code": "GB",
+      "country": "United Kingdom"
+    },
+    {
+      "code": "AT",
+      "country": "Austria"
+    },
+    {
+      "code": "BE",
+      "country": "Belgium"
+    },
+    {
+      "code": "BG",
+      "country": "Bulgaria"
+    },
+    {
+      "code": "HR",
+      "country": "Croatia"
+    },
+    {
+      "code": "CY",
+      "country": "Cyprus"
+    },
+    {
+      "code": "CZ",
+      "country": "Czechia"
+    },
+    {
+      "code": "DK",
+      "country": "Denmark"
+    },
+    {
+      "code": "EE",
+      "country": "Estonia"
+    },
+    {
+      "code": "FI",
+      "country": "Finland"
+    },
+    {
+      "code": "FR",
+      "country": "France"
+    },
+    {
+      "code": "DE",
+      "country": "Germany"
+    },
+    {
+      "code": "GR",
+      "country": "Greece"
+    },
+    {
+      "code": "HU",
+      "country": "Hungary"
+    },
+    {
+      "code": "IE",
+      "country": "Ireland"
+    },
+    {
+      "code": "IT",
+      "country": "Italy"
+    },
+    {
+      "code": "LV",
+      "country": "Latvia"
+    },
+    {
+      "code": "LT",
+      "country": "Lithuania"
+    },
+    {
+      "code": "LU",
+      "country": "Luxembourg"
+    },
+    {
+      "code": "MT",
+      "country": "Malta"
+    },
+    {
+      "code": "NL",
+      "country": "Netherlands"
+    },
+    {
+      "code": "PL",
+      "country": "Poland"
+    },
+    {
+      "code": "PT",
+      "country": "Portugal"
+    },
+    {
+      "code": "RO",
+      "country": "Romania"
+    },
+    {
+      "code": "SK",
+      "country": "Slovakia"
+    },
+    {
+      "code": "SI",
+      "country": "Slovenia"
+    },
+    {
+      "code": "ES",
+      "country": "Spain"
+    },
+    {
+      "code": "SE",
+      "country": "Sweden"
+    }
+  ]
+}

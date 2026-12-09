@@ -1,0 +1,16 @@
+{
+  "version": "2026-10-20.2",
+  "input_languages": ["en", "zh", "de"],
+  "languages": [
+    {"name":"Chinese", "aliases":["Chinese","Mandarin Chinese","Madarin Chinese","Mandarin","Madarin","Chinesisch","Mandarin-Chinesisch","Chinesische Sprache","中文","汉语","漢語","华语","華語","普通话","普通話"]},
+    {"name":"English", "aliases":["English","English language","Englisch","Englische Sprache","英语","英語","英文"]},
+    {"name":"German", "aliases":["German","German language","Deutsch","Deutsche Sprache","德语","德語","德文"]},
+    {"name":"Spanish", "aliases":["Spanish","Spanish language","Spanisch","Spanische Sprache","Español","西班牙语","西班牙語","西语","西語"]},
+    {"name":"Japanese", "aliases":["Japanese","Japanese language","Japanisch","Japanische Sprache","日语","日語","日文","日本語"]}
+  ],
+  "proficiency_rules": [
+    {"level":"C2", "aliases":["Native Speaker Proficiency","Native Speaker","Native Proficiency","Native","Mother Tongue","Mother Language","First Language","Muttersprache","Mutter Sprache","Muttersprachler","Muttersprachlerin","muttersprachlich","muttersprachliche Kenntnisse","muttersprachliches Niveau","Erstsprache","母语水平","母語水平","母语","母語","本族语","本族語"]},
+    {"level":"A1", "aliases":["Absolute Beginner","Beginner Level","Beginner","Just Starting","Just Begun","nur beginnen","gerade angefangen","Anfänger","Anfängerin","Anfaenger","Anfängerniveau","Anfängerkenntnisse","初学者","初學者","初学","初學","刚开始","剛開始","入门","入門"]}
+  ],
+  "policy": "Automatic extraction accepts known language names/aliases only; arbitrary labels and country names are not language skills. Manual language editing remains available. Owner-defined keyword normalization: native wording maps to C2 and beginner wording to A1. Explicit A1-C2 labels are preserved. Missing, negated, target and conflicting levels stay unknown. Original CV evidence is retained. This is not certification verification."
+}
