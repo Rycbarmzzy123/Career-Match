@@ -1,0 +1,2521 @@
+{
+  "version": 1,
+  "generated_at": "2026-10-22T14:21:11.064Z",
+  "private_engineering_only": true,
+  "policy_version": "1.4-ready055",
+  "policy_sha256": "89f90945b7f9990e53d7889a99a80450e689d64fdabe94c6e0b7cd0ff0c85331",
+  "coverage_evidence": "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json",
+  "seed_attribution": "LastRound AI; pinned CC BY 4.0 directory: https://github.com/fyrosofttech/lastroundai-hiring-data/tree/2816bfadd65b7bbec23701dd036bcc7496c729db/ats-directory ; publisher links https://lastroundai.com/blog/greenhouse-lever-job-board-api-salary and https://lastroundai.com/blog/salary-transparency-study-2026 ; modified: filtered/verified registry, no JD licence inferred",
+  "sources": [
+    {
+      "source_id": "greenhouse:global:monzo",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "monzo",
+      "employer_id": "employer:monzo",
+      "employer_name": "Monzo",
+      "official_identity_urls": [
+        "https://job-boards.greenhouse.io/monzo"
+      ],
+      "identity_checked_at": "2026-10-18T13:10:24.847Z",
+      "seed_version": "existing-five-board-project-baseline",
+      "seed_license": "Existing first-party board identity; LEG008 private metadata disposition",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:monzo",
+      "approved_job_hosts": [],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "existing_registered_board; private metadata caveats retained",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:celonis",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "celonis",
+      "employer_id": "employer:celonis",
+      "employer_name": "Celonis",
+      "official_identity_urls": [
+        "https://job-boards.greenhouse.io/celonis"
+      ],
+      "identity_checked_at": "2026-10-18T13:10:24.847Z",
+      "seed_version": "existing-five-board-project-baseline",
+      "seed_license": "Existing first-party board identity; LEG008 private metadata disposition",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:celonis",
+      "approved_job_hosts": [],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "existing_registered_board; private metadata caveats retained",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:getyourguide",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "getyourguide",
+      "employer_id": "employer:getyourguide",
+      "employer_name": "GetYourGuide",
+      "official_identity_urls": [
+        "https://job-boards.greenhouse.io/getyourguide"
+      ],
+      "identity_checked_at": "2026-10-18T13:10:24.847Z",
+      "seed_version": "existing-five-board-project-baseline",
+      "seed_license": "Existing first-party board identity; LEG008 private metadata disposition",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:getyourguide",
+      "approved_job_hosts": [],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "existing_registered_board; private metadata caveats retained",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:doctolib",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "doctolib",
+      "employer_id": "employer:doctolib",
+      "employer_name": "Doctolib",
+      "official_identity_urls": [
+        "https://job-boards.greenhouse.io/doctolib"
+      ],
+      "identity_checked_at": "2026-10-18T13:10:24.847Z",
+      "seed_version": "existing-five-board-project-baseline",
+      "seed_license": "Existing first-party board identity; LEG008 private metadata disposition",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:doctolib",
+      "approved_job_hosts": [],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "existing_registered_board; private metadata caveats retained",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:smartlyio",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "smartlyio",
+      "employer_id": "employer:smartlyio",
+      "employer_name": "Smartly",
+      "official_identity_urls": [
+        "https://job-boards.greenhouse.io/smartlyio"
+      ],
+      "identity_checked_at": "2026-10-18T13:10:24.847Z",
+      "seed_version": "existing-five-board-project-baseline",
+      "seed_license": "Existing first-party board identity; LEG008 private metadata disposition",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:smartlyio",
+      "approved_job_hosts": [],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "existing_registered_board; private metadata caveats retained",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:figma",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "figma",
+      "employer_id": "employer:figma",
+      "employer_name": "Figma",
+      "official_identity_urls": [
+        "https://www.figma.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T07:50:05.569923+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:figma",
+      "approved_job_hosts": [
+        "www.figma.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:reddit",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "reddit",
+      "employer_id": "employer:reddit",
+      "employer_name": "Reddit",
+      "official_identity_urls": [
+        "https://www.redditinc.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T07:50:06.747136+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:reddit",
+      "approved_job_hosts": [
+        "www.redditinc.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:canonical",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "canonical",
+      "employer_id": "employer:canonical",
+      "employer_name": "Canonical",
+      "official_identity_urls": [
+        "https://canonical.com/careers/all"
+      ],
+      "identity_checked_at": "2026-10-22T07:50:08.814259+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:canonical",
+      "approved_job_hosts": [
+        "canonical.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:intercom",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "intercom",
+      "employer_id": "employer:intercom-fin",
+      "employer_name": "Fin",
+      "official_identity_urls": [
+        "https://www.intercom.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T07:50:20.710436+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:intercom",
+      "approved_job_hosts": [
+        "www.intercom.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:algolia",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "algolia",
+      "employer_id": "employer:algolia",
+      "employer_name": "Algolia",
+      "official_identity_urls": [
+        "https://www.algolia.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T07:50:27.141929+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:algolia",
+      "approved_job_hosts": [
+        "www.algolia.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:gocardless",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "gocardless",
+      "employer_id": "employer:gocardless",
+      "employer_name": "GoCardless",
+      "official_identity_urls": [
+        "https://gocardless.com/about/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T07:50:36.561033+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:gocardless",
+      "approved_job_hosts": [
+        "gocardless.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:stripe",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "stripe",
+      "employer_id": "employer:stripe",
+      "employer_name": "Stripe",
+      "official_identity_urls": [
+        "https://stripe.com/jobs/search"
+      ],
+      "identity_checked_at": "2026-10-22T07:50:43.400265+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:stripe",
+      "approved_job_hosts": [
+        "stripe.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_exact_ID_plus_official_destination_and_brand_alias_check_NOT_direct_token_chain",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:samsara",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "samsara",
+      "employer_id": "employer:samsara",
+      "employer_name": "samsara",
+      "official_identity_urls": [
+        "https://www.samsara.com/company/careers/roles"
+      ],
+      "identity_checked_at": "2026-10-22T07:51:07.838371+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:samsara",
+      "approved_job_hosts": [
+        "www.samsara.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_exact_ID_plus_official_destination_and_brand_alias_check_NOT_direct_token_chain",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:robinhood",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "robinhood",
+      "employer_id": "employer:robinhood",
+      "employer_name": "Robinhood",
+      "official_identity_urls": [
+        "https://careers.robinhood.com/"
+      ],
+      "identity_checked_at": "2026-10-22T07:58:48.496538+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:robinhood",
+      "approved_job_hosts": [
+        "careers.robinhood.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:tide",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "tide",
+      "employer_id": "employer:tide",
+      "employer_name": "Careers at Tide",
+      "official_identity_urls": [
+        "https://www.tide.co/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T07:59:02.127565+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:tide",
+      "approved_job_hosts": [
+        "www.tide.co"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:dataiku",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "dataiku",
+      "employer_id": "employer:dataiku",
+      "employer_name": "Dataiku",
+      "official_identity_urls": [
+        "https://www.dataiku.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T07:59:11.626047+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "hold",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": false,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:dataiku",
+      "approved_job_hosts": [
+        "www.dataiku.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:ripple",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "ripple",
+      "employer_id": "employer:ripple",
+      "employer_name": "ripple",
+      "official_identity_urls": [
+        "https://ripple.com/careers/all-jobs/"
+      ],
+      "identity_checked_at": "2026-10-22T07:59:33.738014+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:ripple",
+      "approved_job_hosts": [
+        "ripple.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_exact_ID_plus_official_destination_and_brand_alias_check_NOT_direct_token_chain",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:wolt",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "wolt",
+      "employer_id": "employer:wolt",
+      "employer_name": "Wolt - English",
+      "official_identity_urls": [
+        "https://careers.wolt.com/en/jobs"
+      ],
+      "identity_checked_at": "2026-10-22T07:59:49.324863+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:wolt",
+      "approved_job_hosts": [
+        "careers.wolt.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:launchdarkly",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "launchdarkly",
+      "employer_id": "employer:launchdarkly",
+      "employer_name": "LaunchDarkly",
+      "official_identity_urls": [
+        "https://launchdarkly.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T07:59:53.542111+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:launchdarkly",
+      "approved_job_hosts": [
+        "launchdarkly.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:collibra",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "collibra",
+      "employer_id": "employer:collibra",
+      "employer_name": "Collibra",
+      "official_identity_urls": [
+        "https://www.collibra.com/us/en/company/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:00:07.229713+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:collibra",
+      "approved_job_hosts": [
+        "www.collibra.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_exact_ID_plus_official_destination_and_brand_alias_check_NOT_direct_token_chain",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:blackduck",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "blackduck",
+      "employer_id": "employer:blackduck",
+      "employer_name": "Black Duck Software, Inc.",
+      "official_identity_urls": [
+        "https://www.blackduck.com/company/careers.html"
+      ],
+      "identity_checked_at": "2026-10-22T08:00:15.651887+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:blackduck",
+      "approved_job_hosts": [
+        "www.blackduck.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:pinterest",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "pinterest",
+      "employer_id": "employer:pinterest",
+      "employer_name": "pinterest",
+      "official_identity_urls": [
+        "https://www.pinterestcareers.com/jobs/"
+      ],
+      "identity_checked_at": "2026-10-22T08:00:27.255787+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:pinterest",
+      "approved_job_hosts": [
+        "www.pinterestcareers.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_exact_ID_plus_official_destination_and_brand_alias_check_NOT_direct_token_chain",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:boku",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "boku",
+      "employer_id": "employer:boku",
+      "employer_name": "Boku",
+      "official_identity_urls": [
+        "https://www.boku.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T08:07:06.425277+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:boku",
+      "approved_job_hosts": [
+        "www.boku.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:carta",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "carta",
+      "employer_id": "employer:carta",
+      "employer_name": "Carta",
+      "official_identity_urls": [
+        "https://carta.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T08:07:22.694327+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:carta",
+      "approved_job_hosts": [
+        "carta.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:feedzai",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "feedzai",
+      "employer_id": "employer:feedzai",
+      "employer_name": "Feedzai",
+      "official_identity_urls": [
+        "https://careers.feedzai.com/"
+      ],
+      "identity_checked_at": "2026-10-22T08:07:47.198815+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:feedzai",
+      "approved_job_hosts": [
+        "careers.feedzai.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_exact_ID_plus_official_destination_and_brand_alias_check_NOT_direct_token_chain",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:greenhouse",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "greenhouse",
+      "employer_id": "employer:greenhouse",
+      "employer_name": "Greenhouse",
+      "official_identity_urls": [
+        "https://www.greenhouse.com/careers/opportunities"
+      ],
+      "identity_checked_at": "2026-10-22T08:07:57.817745+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:greenhouse",
+      "approved_job_hosts": [
+        "www.greenhouse.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:keplergroup",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "keplergroup",
+      "employer_id": "employer:keplergroup",
+      "employer_name": "Kepler Group",
+      "official_identity_urls": [
+        "https://www.keplergrp.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:08:12.577225+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:keplergroup",
+      "approved_job_hosts": [
+        "www.keplergrp.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:lattice",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "lattice",
+      "employer_id": "employer:lattice",
+      "employer_name": "lattice",
+      "official_identity_urls": [
+        "https://lattice.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:08:15.740060+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:lattice",
+      "approved_job_hosts": [
+        "lattice.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:mixpanel",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "mixpanel",
+      "employer_id": "employer:mixpanel",
+      "employer_name": "Mixpanel",
+      "official_identity_urls": [
+        "https://mixpanel.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T08:08:24.325410+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:mixpanel",
+      "approved_job_hosts": [
+        "mixpanel.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:mozilla",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "mozilla",
+      "employer_id": "employer:mozilla",
+      "employer_name": "Mozilla",
+      "official_identity_urls": [
+        "https://www.mozilla.org/en-US/careers/listings/"
+      ],
+      "identity_checked_at": "2026-10-22T08:08:29.620500+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:mozilla",
+      "approved_job_hosts": [
+        "www.mozilla.org"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:newrelic",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "newrelic",
+      "employer_id": "employer:newrelic",
+      "employer_name": "New Relic",
+      "official_identity_urls": [
+        "https://newrelic.com/about/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:08:35.971333+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:newrelic",
+      "approved_job_hosts": [
+        "newrelic.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:sigmacomputing",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "sigmacomputing",
+      "employer_id": "employer:sigmacomputing",
+      "employer_name": "Sigma Computing",
+      "official_identity_urls": [
+        "https://www.sigmacomputing.com/company/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:10:53.002936+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:sigmacomputing",
+      "approved_job_hosts": [
+        "www.sigmacomputing.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:stackadapt",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "stackadapt",
+      "employer_id": "employer:stackadapt",
+      "employer_name": "StackAdapt",
+      "official_identity_urls": [
+        "https://www.stackadapt.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:10:57.197894+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:stackadapt",
+      "approved_job_hosts": [
+        "www.stackadapt.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:tanium",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "tanium",
+      "employer_id": "employer:tanium",
+      "employer_name": "tanium",
+      "official_identity_urls": [
+        "https://www.tanium.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T08:11:01.580695+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:tanium",
+      "approved_job_hosts": [
+        "www.tanium.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:taskrabbit",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "taskrabbit",
+      "employer_id": "employer:taskrabbit",
+      "employer_name": "Taskrabbit",
+      "official_identity_urls": [
+        "https://www.taskrabbit.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:11:05.780537+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:taskrabbit",
+      "approved_job_hosts": [
+        "www.taskrabbit.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:tripadvisor",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "tripadvisor",
+      "employer_id": "employer:tripadvisor",
+      "employer_name": "Tripadvisor",
+      "official_identity_urls": [
+        "https://careers.tripadvisor.com/"
+      ],
+      "identity_checked_at": "2026-10-22T08:11:13.275589+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:tripadvisor",
+      "approved_job_hosts": [
+        "careers.tripadvisor.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:valtech",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "valtech",
+      "employer_id": "employer:valtech",
+      "employer_name": "Valtech",
+      "official_identity_urls": [
+        "https://www.valtech.com/career/"
+      ],
+      "identity_checked_at": "2026-10-22T08:11:20.639019+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:valtech",
+      "approved_job_hosts": [
+        "www.valtech.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:zoominfo",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "zoominfo",
+      "employer_id": "employer:zoominfo",
+      "employer_name": "zoominfo",
+      "official_identity_urls": [
+        "https://www.zoominfo.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T08:11:44.892191+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:zoominfo",
+      "approved_job_hosts": [
+        "www.zoominfo.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_exact_ID_plus_official_destination_and_brand_alias_check_NOT_direct_token_chain",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:tines",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "tines",
+      "employer_id": "employer:tines",
+      "employer_name": "Tines",
+      "official_identity_urls": [
+        "https://www.tines.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:08:56.759258+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:tines",
+      "approved_job_hosts": [
+        "www.tines.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:alphasense",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "alphasense",
+      "employer_id": "employer:alphasense",
+      "employer_name": "AlphaSense",
+      "official_identity_urls": [
+        "https://www.alpha-sense.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:09:12.526883+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:alphasense",
+      "approved_job_hosts": [
+        "www.alpha-sense.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:apaleo",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "apaleo",
+      "employer_id": "employer:apaleo",
+      "employer_name": "Apaleo",
+      "official_identity_urls": [
+        "https://apaleo.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:09:20.952970+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:apaleo",
+      "approved_job_hosts": [
+        "apaleo.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:appinio",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "appinio",
+      "employer_id": "employer:appinio",
+      "employer_name": "Appinio",
+      "official_identity_urls": [
+        "https://www.appinio.com/en/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:09:24.108723+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:appinio",
+      "approved_job_hosts": [
+        "www.appinio.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:artefact",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "artefact",
+      "employer_id": "employer:artefact",
+      "employer_name": "Artefact",
+      "official_identity_urls": [
+        "https://www.artefact.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:09:27.268500+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:artefact",
+      "approved_job_hosts": [
+        "www.artefact.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:moonfare",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "moonfare",
+      "employer_id": "employer:moonfare",
+      "employer_name": "moonfare",
+      "official_identity_urls": [
+        "https://www.moonfare.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:10:31.108238+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:moonfare",
+      "approved_job_hosts": [
+        "www.moonfare.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:navvis",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "navvis",
+      "employer_id": "employer:navvis",
+      "employer_name": "NavVis",
+      "official_identity_urls": [
+        "https://www.navvis.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:10:35.331569+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:navvis",
+      "approved_job_hosts": [
+        "www.navvis.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:nearform",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "nearform",
+      "employer_id": "employer:nearform",
+      "employer_name": "Nearform",
+      "official_identity_urls": [
+        "https://www.nearform.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:10:39.549204+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:nearform",
+      "approved_job_hosts": [
+        "www.nearform.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:netcraft",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "netcraft",
+      "employer_id": "employer:netcraft",
+      "employer_name": "netcraft",
+      "official_identity_urls": [
+        "https://www.netcraft.com/company/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:10:56.559109+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:netcraft",
+      "approved_job_hosts": [
+        "www.netcraft.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:nitrosoftwareinc",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "nitrosoftwareinc",
+      "employer_id": "employer:nitrosoftwareinc",
+      "employer_name": "nitrosoftwareinc",
+      "official_identity_urls": [
+        "https://www.gonitro.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:11:00.755363+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:nitrosoftwareinc",
+      "approved_job_hosts": [
+        "www.gonitro.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:onetrust",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "onetrust",
+      "employer_id": "employer:onetrust",
+      "employer_name": "onetrust",
+      "official_identity_urls": [
+        "https://www.onetrust.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:11:26.132878+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:onetrust",
+      "approved_job_hosts": [
+        "www.onetrust.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:outfit7",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "outfit7",
+      "employer_id": "employer:outfit7",
+      "employer_name": "Outfit7",
+      "official_identity_urls": [
+        "https://outfit7.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:11:43.371958+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:outfit7",
+      "approved_job_hosts": [
+        "outfit7.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_payload",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:abbyy",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "abbyy",
+      "employer_id": "employer:abbyy",
+      "employer_name": "ABBYY",
+      "official_identity_urls": [
+        "https://www.abbyy.com/company/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:11:49.690794+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:abbyy",
+      "approved_job_hosts": [
+        "www.abbyy.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:tenableinc",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "tenableinc",
+      "employer_id": "employer:tenableinc",
+      "employer_name": "Tenable, Inc.",
+      "official_identity_urls": [
+        "https://www.tenable.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:12:23.849445+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:tenableinc",
+      "approved_job_hosts": [
+        "www.tenable.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:shifttechnology",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "shifttechnology",
+      "employer_id": "employer:shifttechnology",
+      "employer_name": "Shift Technology",
+      "official_identity_urls": [
+        "https://www.shift-technology.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:18:25.446449+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:shifttechnology",
+      "approved_job_hosts": [
+        "www.shift-technology.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:saucelabs",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "saucelabs",
+      "employer_id": "employer:saucelabs",
+      "employer_name": "Sauce Labs Inc.",
+      "official_identity_urls": [
+        "https://saucelabs.com/company/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:18:28.610977+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:saucelabs",
+      "approved_job_hosts": [
+        "saucelabs.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:bitwarden",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "bitwarden",
+      "employer_id": "employer:bitwarden",
+      "employer_name": "Bitwarden",
+      "official_identity_urls": [
+        "https://bitwarden.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:20:11.883197+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:bitwarden",
+      "approved_job_hosts": [
+        "bitwarden.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "indirect_official_exact_id_title_links",
+      "identity_admission_evidence": [
+        "docs/boss/reviews/SOURCE_IDENTITY_ADMISSIONS_SUPPLEMENT_2026-10-22.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:fireblocks",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "fireblocks",
+      "employer_id": "employer:fireblocks",
+      "employer_name": "Fireblocks",
+      "official_identity_urls": [
+        "https://www.fireblocks.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:25:24.917475+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:fireblocks",
+      "approved_job_hosts": [
+        "www.fireblocks.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:blockchain",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "blockchain",
+      "employer_id": "employer:blockchain",
+      "employer_name": "Blockchain.com",
+      "official_identity_urls": [
+        "https://www.blockchain.com/careers"
+      ],
+      "identity_checked_at": "2026-10-22T13:25:29.458687+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:blockchain",
+      "approved_job_hosts": [
+        "www.blockchain.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:complyadvantage",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "complyadvantage",
+      "employer_id": "employer:complyadvantage",
+      "employer_name": "ComplyAdvantage",
+      "official_identity_urls": [
+        "https://complyadvantage.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:25:41.024504+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:complyadvantage",
+      "approved_job_hosts": [
+        "complyadvantage.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:behavox",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "behavox",
+      "employer_id": "employer:behavox",
+      "employer_name": "Behavox",
+      "official_identity_urls": [
+        "https://www.behavox.com/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:25:46.301789+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:behavox",
+      "approved_job_hosts": [
+        "www.behavox.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    },
+    {
+      "source_id": "greenhouse:global:pendo",
+      "ats": "greenhouse",
+      "instance": "global",
+      "slug": "pendo",
+      "employer_id": "employer:pendo",
+      "employer_name": "Pendo",
+      "official_identity_urls": [
+        "https://www.pendo.io/careers/"
+      ],
+      "identity_checked_at": "2026-10-22T13:25:50.500553+00:00",
+      "seed_version": "2816bfadd65b7bbec23701dd036bcc7496c729db",
+      "seed_license": "CC-BY-4.0 per pinned README",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:pendo",
+      "approved_job_hosts": [
+        "www.pendo.io"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "see COVERAGE evidence; no direct-chain assertion",
+      "identity_admission_evidence": [
+        "evidence/data/COVERAGE-005_2026-10-22/batches/ready-055.json"
+      ]
+    }
+  ]
+}

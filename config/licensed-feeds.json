@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "common_policy_sha256": "4278df1c89b3079d00997d31065a1daae0a7329919b33d2feceeafbfc87903cb",
+  "feeds": [
+    {
+      "id": "himalayas:public-jobs-api",
+      "provider": "himalayas",
+      "origin": "https://himalayas.app",
+      "path": "/jobs/api/search",
+      "policy_record_sha256": "02f3347e656e03d7cdc940d79a1c08f605349ad334233415c3fc31bf94b05a52",
+      "refresh_seconds": 86400,
+      "max_without_success_seconds": 172800,
+      "max_response_bytes": 2097152,
+      "enabled": false
+    },
+    {
+      "id": "arbeitnow:de:job-board-api",
+      "provider": "arbeitnow",
+      "country": "DE",
+      "origin": "https://www.arbeitnow.com",
+      "path": "/api/job-board-api",
+      "policy_record_sha256": "6a360f76932e6e6c6ea7c5859cdb14518ace14e7ed0e1f1fe2edcc1b2d0064fc",
+      "refresh_seconds": 86400,
+      "max_without_success_seconds": 172800,
+      "max_response_bytes": 8388608,
+      "enabled": true
+    },
+    {
+      "id": "arbeitnow:gb:job-board-api",
+      "provider": "arbeitnow",
+      "country": "GB",
+      "origin": "https://www.arbeitnow.co.uk",
+      "path": "/api/job-board-api",
+      "policy_record_sha256": "9297eda2d4b996c8c79ceaf1be3f16e682fcce54e91850a07e2ea2b94890b228",
+      "refresh_seconds": 86400,
+      "max_without_success_seconds": 172800,
+      "max_response_bytes": 2097152,
+      "enabled": true
+    }
+  ]
+}

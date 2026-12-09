@@ -1,0 +1,1399 @@
+{
+  "version": 1,
+  "use": "local_private_project",
+  "review_id": "GH-METRO-DISCOVERY_2026-11-05",
+  "note": "Boards with current Greater Manchester jobs found by the one-off discovery (evidence/data/GH-METRO-DISCOVERY_2026-11-05/RUN.md). Local, private project use: one content=false list read per board per day, minimal facts only, no descriptions, no redistribution. Excluded false positives: bayada, elleanursing, usamechasp (US places). 11 Nov 2026: 12 finance/consulting boards added by owner decision (discovery OWNER-FINANCE-ADDITION_2026-11-11), same use and limits. 12 Nov 2026: London-focused finance/consulting/tech boards added by owner request (OWNER-LONDON-ADDITION_2026-11-12), same use and limits.",
+  "boards": [
+    {
+      "slug": "thehutgroup",
+      "label": "THG",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 82,
+      "observed_at": "2026-11-05T11:50:16.087Z"
+    },
+    {
+      "slug": "amoriabond",
+      "label": "Amoria Bond",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 18,
+      "observed_at": "2026-11-04T23:48:29.825Z"
+    },
+    {
+      "slug": "wppmedia",
+      "label": "WPP Media",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 17,
+      "observed_at": "2026-11-05T12:00:38.989Z"
+    },
+    {
+      "slug": "autotrader",
+      "label": "Auto Trader",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 16,
+      "observed_at": "2026-11-04T23:52:44.811Z"
+    },
+    {
+      "slug": "jensenhughes",
+      "label": "Jensen Hughes",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 12,
+      "observed_at": "2026-11-05T09:42:24.482Z"
+    },
+    {
+      "slug": "mark43",
+      "label": "Mark43",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 12,
+      "observed_at": "2026-11-05T09:53:15.778Z"
+    },
+    {
+      "slug": "nucleus",
+      "label": "Nucleus",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 11,
+      "observed_at": "2026-11-05T10:01:32.789Z"
+    },
+    {
+      "slug": "anaplan",
+      "label": "Anaplan",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 10,
+      "observed_at": "2026-11-04T23:48:39.843Z"
+    },
+    {
+      "slug": "realchemistry",
+      "label": "Real Chemistry",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 10,
+      "observed_at": "2026-11-05T11:33:49.114Z"
+    },
+    {
+      "slug": "fanaticscommerce",
+      "label": "Fanatics",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 10,
+      "observed_at": "2026-11-05T00:17:04.862Z"
+    },
+    {
+      "slug": "roku",
+      "label": "Roku",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 8,
+      "observed_at": "2026-11-05T11:36:30.886Z"
+    },
+    {
+      "slug": "dept",
+      "label": "DEPT",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 6,
+      "observed_at": "2026-11-05T00:09:16.930Z"
+    },
+    {
+      "slug": "guidepoint",
+      "label": "Guidepoint",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 6,
+      "observed_at": "2026-11-05T09:34:56.574Z"
+    },
+    {
+      "slug": "blankstreet",
+      "label": "Blank Street",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 5,
+      "observed_at": "2026-11-04T23:56:10.471Z"
+    },
+    {
+      "slug": "stage",
+      "label": "Stage",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 5,
+      "observed_at": "2026-11-05T11:44:46.336Z"
+    },
+    {
+      "slug": "fieldwire",
+      "label": "Fieldwire",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 4,
+      "observed_at": "2026-11-05T00:17:49.877Z"
+    },
+    {
+      "slug": "awin",
+      "label": "Awin",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 4,
+      "observed_at": "2026-11-04T23:53:05.975Z"
+    },
+    {
+      "slug": "portwest",
+      "label": "Portwest",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 4,
+      "observed_at": "2026-11-05T11:30:30.397Z"
+    },
+    {
+      "slug": "netcraft",
+      "label": "Netcraft",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 3,
+      "observed_at": "2026-11-05T09:59:22.452Z"
+    },
+    {
+      "slug": "aloyoga",
+      "label": "Alo Yoga",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 3,
+      "observed_at": "2026-11-04T23:47:38.474Z"
+    },
+    {
+      "slug": "zenoti",
+      "label": "Zenoti",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 3,
+      "observed_at": "2026-11-05T12:01:53.223Z"
+    },
+    {
+      "slug": "raisin",
+      "label": "Raisin",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 3,
+      "observed_at": "2026-11-05T11:33:21.732Z"
+    },
+    {
+      "slug": "sohohousecaterer",
+      "label": "Sohohousecaterer",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T11:42:28.607Z"
+    },
+    {
+      "slug": "lhvuk",
+      "label": "Lhvuk",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T09:50:12.668Z"
+    },
+    {
+      "slug": "thoughtworks",
+      "label": "Thoughtworks",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T11:51:09.989Z"
+    },
+    {
+      "slug": "valtech",
+      "label": "Valtech",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T11:56:03.335Z"
+    },
+    {
+      "slug": "accelerationpartners",
+      "label": "Accelerationpartners",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-04T23:44:31.434Z"
+    },
+    {
+      "slug": "focalsystems",
+      "label": "Focalsystems",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T09:28:42.955Z"
+    },
+    {
+      "slug": "convene",
+      "label": "Convene",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T00:05:56.774Z"
+    },
+    {
+      "slug": "indiecampers",
+      "label": "Indiecampers",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T09:39:41.841Z"
+    },
+    {
+      "slug": "janes",
+      "label": "Janes",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T09:42:08.981Z"
+    },
+    {
+      "slug": "inizio",
+      "label": "Inizio",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 2,
+      "observed_at": "2026-11-05T09:39:58.243Z"
+    },
+    {
+      "slug": "betsson",
+      "label": "Betsson",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-04T23:55:01.716Z"
+    },
+    {
+      "slug": "block",
+      "label": "Block",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-04T23:56:17.967Z"
+    },
+    {
+      "slug": "sumup",
+      "label": "SumUp",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T11:46:25.427Z"
+    },
+    {
+      "slug": "beyondtrust",
+      "label": "Beyondtrust",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-04T23:55:14.175Z"
+    },
+    {
+      "slug": "vmlenterprisesolutions",
+      "label": "Vmlenterprisesolutions",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T11:57:57.003Z"
+    },
+    {
+      "slug": "abc",
+      "label": "Abc",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-04T23:44:09.565Z"
+    },
+    {
+      "slug": "ukmed",
+      "label": "Ukmed",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T11:54:18.857Z"
+    },
+    {
+      "slug": "bdainc",
+      "label": "Bdainc",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-04T23:54:16.446Z"
+    },
+    {
+      "slug": "gumgum",
+      "label": "Gumgum",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T09:35:04.215Z"
+    },
+    {
+      "slug": "reachdesk",
+      "label": "Reachdesk",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T11:33:42.837Z"
+    },
+    {
+      "slug": "metropolis",
+      "label": "Metropolis",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T09:55:19.558Z"
+    },
+    {
+      "slug": "iai",
+      "label": "Iai",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T09:38:30.643Z"
+    },
+    {
+      "slug": "feverup",
+      "label": "Feverup",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T00:17:41.117Z"
+    },
+    {
+      "slug": "sonderaustralia",
+      "label": "Sonderaustralia",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T11:42:51.073Z"
+    },
+    {
+      "slug": "speechify",
+      "label": "Speechify",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T11:43:48.535Z"
+    },
+    {
+      "slug": "secret123",
+      "label": "Secret123",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-05T11:38:58.660Z"
+    },
+    {
+      "slug": "capitalontap",
+      "label": "Capitalontap",
+      "enabled": true,
+      "discovery": "GH-METRO-DISCOVERY_2026-11-05",
+      "manchester_at_discovery": 1,
+      "observed_at": "2026-11-04T23:59:58.123Z"
+    },
+    {
+      "slug": "capco",
+      "label": "Capco",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 80,
+      "de_at_addition": 65,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "baringa",
+      "label": "Baringa",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 35,
+      "de_at_addition": 5,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "thirdbridge",
+      "label": "Third Bridge",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 44,
+      "de_at_addition": 10,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "alphasense",
+      "label": "AlphaSense",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 34,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "squarepointcapital",
+      "label": "Squarepoint Capital",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 66,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "janestreet",
+      "label": "Jane Street",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 60,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "quberesearchandtechnologies",
+      "label": "Qube Research & Technologies",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 81,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "addepar1",
+      "label": "Addepar",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 33,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "stripe",
+      "label": "Stripe",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 55,
+      "de_at_addition": 11,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "hellofresh",
+      "label": "HelloFresh",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 35,
+      "de_at_addition": 68,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "helsing",
+      "label": "Helsing",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 35,
+      "de_at_addition": 113,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "databricks",
+      "label": "Databricks",
+      "enabled": true,
+      "discovery": "OWNER-FINANCE-ADDITION_2026-11-11",
+      "uk_at_addition": 49,
+      "de_at_addition": 33,
+      "observed_at": "2026-11-11T21:40:00.000Z"
+    },
+    {
+      "slug": "monzo",
+      "label": "Monzo",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 48,
+      "uk_at_addition": 53,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "drweng",
+      "label": "DRW",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 45,
+      "uk_at_addition": 45,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "wehrtyou",
+      "label": "Hudson River Trading",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 32,
+      "uk_at_addition": 32,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "mangroup",
+      "label": "Man Group",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 27,
+      "uk_at_addition": 27,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "financialtimes33",
+      "label": "Financial Times",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 27,
+      "uk_at_addition": 29,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "theeconomistgroup",
+      "label": "The Economist Group",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 33,
+      "uk_at_addition": 33,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "ripple",
+      "label": "Ripple",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 26,
+      "uk_at_addition": 31,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "gibsondunn",
+      "label": "Gibson Dunn",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 26,
+      "uk_at_addition": 26,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "blockchain",
+      "label": "Blockchain.com",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 24,
+      "uk_at_addition": 24,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "jumptrading",
+      "label": "Jump Trading",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 23,
+      "uk_at_addition": 24,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "alphafmcroles",
+      "label": "Alpha FMC",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 20,
+      "uk_at_addition": 22,
+      "de_at_addition": 4,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "alixpartners",
+      "label": "AlixPartners",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 17,
+      "uk_at_addition": 17,
+      "de_at_addition": 25,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "alphasights",
+      "label": "AlphaSights",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 16,
+      "uk_at_addition": 16,
+      "de_at_addition": 3,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "carta",
+      "label": "Carta",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 16,
+      "uk_at_addition": 18,
+      "de_at_addition": 2,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "dvtrading",
+      "label": "DV Trading",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 16,
+      "uk_at_addition": 16,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "point72",
+      "label": "Point72",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 15,
+      "uk_at_addition": 20,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "schonfeld",
+      "label": "Schonfeld",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 15,
+      "uk_at_addition": 15,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "mavensecuritiesholdingltd",
+      "label": "Maven Securities",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 17,
+      "uk_at_addition": 17,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "accordion",
+      "label": "Accordion",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 18,
+      "uk_at_addition": 18,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "liberis",
+      "label": "Liberis",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 12,
+      "uk_at_addition": 14,
+      "de_at_addition": 1,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "teneo",
+      "label": "Teneo",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 11,
+      "uk_at_addition": 13,
+      "de_at_addition": 3,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "wpp",
+      "label": "WPP",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 46,
+      "uk_at_addition": 52,
+      "de_at_addition": 1,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "bursonglobalcareers",
+      "label": "Burson",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 26,
+      "uk_at_addition": 26,
+      "de_at_addition": 4,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "dunnhumby",
+      "label": "dunnhumby",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 23,
+      "uk_at_addition": 23,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "celonis",
+      "label": "Celonis",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 20,
+      "uk_at_addition": 20,
+      "de_at_addition": 66,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "intercom",
+      "label": "Intercom (Fin)",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 30,
+      "uk_at_addition": 30,
+      "de_at_addition": 6,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "nebius",
+      "label": "Nebius",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 34,
+      "uk_at_addition": 53,
+      "de_at_addition": 25,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "tripactions",
+      "label": "Navan",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 33,
+      "uk_at_addition": 33,
+      "de_at_addition": 15,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "anthropic",
+      "label": "Anthropic",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 44,
+      "uk_at_addition": 44,
+      "de_at_addition": 15,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "figma",
+      "label": "Figma",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 20,
+      "uk_at_addition": 20,
+      "de_at_addition": 8,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "braze",
+      "label": "Braze",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 23,
+      "uk_at_addition": 23,
+      "de_at_addition": 5,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "datadog",
+      "label": "Datadog",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 14,
+      "uk_at_addition": 17,
+      "de_at_addition": 2,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "canonical",
+      "label": "Canonical",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 19,
+      "uk_at_addition": 19,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "opentable",
+      "label": "OpenTable",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 28,
+      "uk_at_addition": 29,
+      "de_at_addition": 2,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "sohohouseco",
+      "label": "Soho House & Co.",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 112,
+      "uk_at_addition": 176,
+      "de_at_addition": 13,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "eucalyptus",
+      "label": "Eucalyptus",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 30,
+      "uk_at_addition": 30,
+      "de_at_addition": 7,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "flohealth",
+      "label": "Flo Health",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 18,
+      "uk_at_addition": 19,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "isomorphiclabs",
+      "label": "Isomorphic Labs",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 29,
+      "uk_at_addition": 42,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "scaleai",
+      "label": "Scale AI",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 18,
+      "uk_at_addition": 26,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "quince",
+      "label": "Quince",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 18,
+      "uk_at_addition": 21,
+      "de_at_addition": 16,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "sonyinteractiveentertainmentglobal",
+      "label": "PlayStation (Sony Interactive)",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 32,
+      "uk_at_addition": 35,
+      "de_at_addition": 3,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "waymo",
+      "label": "Waymo",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 26,
+      "uk_at_addition": 26,
+      "de_at_addition": 6,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "neo4j",
+      "label": "Neo4j",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 20,
+      "uk_at_addition": 20,
+      "de_at_addition": 1,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "coreweaveu",
+      "label": "CoreWeave Europe",
+      "enabled": true,
+      "discovery": "OWNER-LONDON-ADDITION_2026-11-12",
+      "london_at_addition": 30,
+      "uk_at_addition": 31,
+      "de_at_addition": 3,
+      "observed_at": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "slug": "onrunning",
+      "label": "On",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 11,
+      "uk_at_addition": 0,
+      "de_at_addition": 3,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "reformation",
+      "label": "Reformation",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 7,
+      "uk_at_addition": 3,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "peloton",
+      "label": "Peloton",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 6,
+      "uk_at_addition": 3,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "gymshark",
+      "label": "Gymshark",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 3,
+      "uk_at_addition": 3,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "glossier",
+      "label": "Glossier",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 2,
+      "uk_at_addition": 2,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "ag1",
+      "label": "AG1",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 2,
+      "uk_at_addition": 1,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "harrys",
+      "label": "Harry's",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 1,
+      "uk_at_addition": 1,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "lush",
+      "label": "Lush",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 1,
+      "uk_at_addition": 1,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "flexport",
+      "label": "Flexport",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 43,
+      "uk_at_addition": 2,
+      "de_at_addition": 5,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "ocadogroup",
+      "label": "Ocado Group",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 36,
+      "uk_at_addition": 29,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "samsara",
+      "label": "Samsara",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 31,
+      "uk_at_addition": 24,
+      "de_at_addition": 2,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "kinexon",
+      "label": "KINEXON",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 27,
+      "uk_at_addition": 0,
+      "de_at_addition": 27,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "tulip",
+      "label": "Tulip Interfaces",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 19,
+      "uk_at_addition": 0,
+      "de_at_addition": 6,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "cognite",
+      "label": "Cognite",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 9,
+      "uk_at_addition": 4,
+      "de_at_addition": 2,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "dexory",
+      "label": "Dexory",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 7,
+      "uk_at_addition": 6,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "project44",
+      "label": "project44",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 6,
+      "uk_at_addition": 0,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "augury",
+      "label": "Augury",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 2,
+      "uk_at_addition": 1,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "ovoenergy",
+      "label": "OVO",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 1,
+      "uk_at_addition": 1,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "graphcore",
+      "label": "Graphcore",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 129,
+      "uk_at_addition": 115,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "isaraerospace",
+      "label": "Isar Aerospace",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 121,
+      "uk_at_addition": 0,
+      "de_at_addition": 108,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "formlabs",
+      "label": "Formlabs",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 38,
+      "uk_at_addition": 0,
+      "de_at_addition": 11,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "lucidmotors",
+      "label": "Lucid Motors",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 31,
+      "uk_at_addition": 1,
+      "de_at_addition": 18,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "psiquantum",
+      "label": "PsiQuantum",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 9,
+      "uk_at_addition": 9,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "flyzipline",
+      "label": "Zipline",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 3,
+      "uk_at_addition": 3,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "rocketlab",
+      "label": "Rocket Lab",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 2,
+      "uk_at_addition": 0,
+      "de_at_addition": 2,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "xometry",
+      "label": "Xometry",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 1,
+      "uk_at_addition": 0,
+      "de_at_addition": 1,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "oura",
+      "label": "Oura",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 10,
+      "uk_at_addition": 6,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "mejuri",
+      "label": "Mejuri",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 10,
+      "uk_at_addition": 10,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "zwift",
+      "label": "Zwift",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 4,
+      "uk_at_addition": 4,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "marvelfusion",
+      "label": "Marvel Fusion",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 16,
+      "uk_at_addition": 0,
+      "de_at_addition": 16,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "konux",
+      "label": "KONUX",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "industrial",
+      "ukeu_at_addition": 3,
+      "uk_at_addition": 0,
+      "de_at_addition": 3,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "planetlabs",
+      "label": "Planet Labs",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 48,
+      "uk_at_addition": 2,
+      "de_at_addition": 25,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "tenstorrent",
+      "label": "Tenstorrent",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 11,
+      "uk_at_addition": 0,
+      "de_at_addition": 5,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "hasbro",
+      "label": "Hasbro",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 10,
+      "uk_at_addition": 7,
+      "de_at_addition": 1,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "butternutbox",
+      "label": "Butternut Box",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "fmcg",
+      "ukeu_at_addition": 23,
+      "uk_at_addition": 6,
+      "de_at_addition": 7,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "ohme",
+      "label": "Ohme",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 23,
+      "uk_at_addition": 20,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "auterion",
+      "label": "Auterion",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 9,
+      "uk_at_addition": 0,
+      "de_at_addition": 8,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "chargepoint",
+      "label": "ChargePoint",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 7,
+      "uk_at_addition": 2,
+      "de_at_addition": 1,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "andurilindustries",
+      "label": "Anduril Industries",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 92,
+      "uk_at_addition": 75,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "recycleye",
+      "label": "Recycleye",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 3,
+      "uk_at_addition": 3,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    },
+    {
+      "slug": "locusrobotics",
+      "label": "Locus Robotics",
+      "enabled": true,
+      "discovery": "OWNER-INDUSTRY-ADDITION_2026-11-13",
+      "sector": "manufacturing",
+      "ukeu_at_addition": 2,
+      "uk_at_addition": 2,
+      "de_at_addition": 0,
+      "observed_at": "2026-11-13T09:00:00.000Z"
+    }
+  ]
+}

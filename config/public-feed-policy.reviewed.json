@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "task_id": "PUBLIC-RELEASE_2026-10-31",
+  "review_date": "2026-10-30",
+  "policy_id": "LEG-PUBLIC-BETA-API-20261030",
+  "mode": "owned_public_job_search_website_and_local_CV",
+  "decision": "allow_with_conditions",
+  "not_legal_advice": true,
+  "not_publisher_warranty": true,
+  "Human_public_release_preparation_authorised": true,
+  "final_hosted_release_checks_pending": true,
+  "no_per_employer_email_or_signature_required_for_licensed_API_display": true,
+  "exclude_from_public": [
+    "all_old_private_or_expired247_sources",
+    "Scout24_private_HTML_or_unconfirmed_GH",
+    "all_other_unbound_sources"
+  ],
+  "no_general_source_hold_reset": true,
+  "common_caps": {
+    "initial_smoke_requests_per_feed": 3,
+    "max_response_bytes": 2097152,
+    "finite_initial_run_requests_max_per_feed": 200,
+    "global_concurrency_max": 2,
+    "host_minimum_interval_seconds": 2,
+    "automatic_retry_after401403429_captcha": false,
+    "pagination": "Only observed documented next/cursor/page; stop limit/empty/end/budget. No per-visitor provider crawl.",
+    "credentials": "Only actual Human-supplied/provider-issued keys, server secret store,never browser/log/URL dump. No accounts/forms/purchases by agents."
+  },
+  "common_public_fields": [
+    "provider_source_id",
+    "provider_job_id",
+    "employer_name",
+    "title",
+    "actual_job_location_country_city",
+    "source_asserted_work_mode_or_unknown",
+    "application_link",
+    "source_job_link",
+    "source_updated_or_published_time_with_correct_semantics",
+    "expiry_if_provided",
+    "observed_at",
+    "source_attribution",
+    "salary_only_if_actually_supplied"
+  ],
+  "common_exclusions": [
+    "applicant_CV_or_profile_data_sent_to_provider",
+    "recruiter_personal_contacts",
+    "tracking_cookies_or_account_data",
+    "unlicensed_logos",
+    "invented_qualifications_locations_or_modes",
+    "whole_provider_feed_export_or_resale"
+  ],
+  "city_contract": {
+    "cities": [
+      {
+        "name": "Mannheim",
+        "country": "DE"
+      },
+      {
+        "name": "Manchester",
+        "country": "GB"
+      }
+    ],
+    "remote_only_counts_toward_physical_city_target": false,
+    "city_proper_and_commuting_area_separate": true,
+    "optional_radius_km": 30,
+    "unknown_mode_not_onsite": true,
+    "remote_false_flag": "May be separately labelled source-indicated non-remote; do not relabel as explicit onsite/hybrid without source evidence.",
+    "country_city_collision_guard_required": true,
+    "no_counts_certified_by_LEG": true
+  },
+  "provider_records": [
+    {
+      "source_id": "himalayas:public-jobs-api",
+      "decision": "allow",
+      "basis_kind": "explicit_API_display_permission",
+      "terms_url": "https://himalayas.app/terms",
+      "sections": [
+        "113(a)-(f)"
+      ],
+      "docs_url": "https://himalayas.app/api",
+      "hosts": [
+        "himalayas.app"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        "/jobs/api",
+        "/jobs/api/search",
+        "/jobs/api/companies/:company/jobs/:slug"
+      ],
+      "purposes": {
+        "public_owned_site_display": "allow",
+        "personal_or_commercial_owned_site": "allow",
+        "server_background_ingestion_cache": "allow",
+        "sanitised_job_description_on_owned_site": "allow",
+        "third_party_syndication_bulk_export_JobPosting_structured_data": "hold",
+        "external_applicant_AI_autoapply": "hold"
+      },
+      "general_terms_reconciliation": "Section113 specifically authorises API integrations and owned-board display including commercial use; general section2 website-material viewing licence is not applied to erase that specific grant.",
+      "application_link": "Use exact applicationLink unchanged for every Apply action; no direct ATS/employer substitution or tracking rewrite.",
+      "attribution": "Visible Himalayas link to the Himalayas job or https://himalayas.app on each sourced result/detail, retained across dedupe.",
+      "distribution": "Only sites/apps the operator controls. No third-party boards/aggregators/Google Jobs/LinkedIn feeds,JobPosting JSON-LD,downloadable source exports or general syndication API. Own same-origin UI pagination is for the operator's site,not a feed product.",
+      "fields_additional": [
+        "guid",
+        "companySlug",
+        "employmentType",
+        "locationRestrictions",
+        "timezoneRestrictions",
+        "expiryDate",
+        "pubDate_as_last_updated",
+        "sanitised_excerpt_or_description",
+        "supplied_salary_period_currency_categories"
+      ],
+      "remote_only": true,
+      "physical_city_target_eligible": false,
+      "eligibility": "Country allowed when locationRestrictions empty or includes that country AND timezoneRestrictions contains one of that country's standard(non-DST) UTC offsets. Unknown restrictions stay unknown; worldwide is remote eligibility,not a city office.",
+      "pagination": {
+        "browse_max_limit": 20,
+        "browse_next": "nextCursor",
+        "search_next": "page until an empty jobs result; short page and estimated totalCount are not completion evidence",
+        "dedupe": "guid",
+        "no_guessed_company_slug": true
+      },
+      "refresh": {
+        "recommended_seconds": 86400,
+        "origin_doc": "Data refreshes daily; no benefit polling more often.",
+        "publisher_terms": "Cache where possible,remain within request limits,remove expired jobs; jobs can close earlier.",
+        "remove_at": "expiryDate or earlier known closure/removal,revocation or permission withdrawal",
+        "complete_snapshot_absence": "Remove only after a successful complete reconciliation; never equate partial/error/429 with zero jobs.",
+        "project_stale_control": "If scheduled refresh unavailable,show dated/stale state and exclude jobs beyond expiry; escalate sustained failure instead of claiming live counts."
+      },
+      "rate": {
+        "anonymous": "No key required; shared public allowance,exact numeric anonymous quota not published in reviewed page.",
+        "keyed_if_Human_later_supplies": "60/minute and10000/UTCday per account,not anonymous allowance.",
+        "stop429": true
+      },
+      "no_Human_key_needed_to_start": true
+    },
+    {
+      "source_id": "arbeitnow:de:job-board-api",
+      "decision": "allow",
+      "max_response_bytes_override": 8388608,
+      "response_cap_amendment": "BOSS authorised8MiB for this DE feed only after an actual HTTP200 response exceeded the project's2MiB cap. This is a project transport budget,not a publisher limit or access-denial override. Keep transport inRAM,discard prose/contacts,store only minimal licensed facts. Other feeds remain2MiB;all other conditions unchanged.",
+      "operator_association": "Reviewed official DE terms page directly links UK domain in its announcement. API permission is on this provider's own terms page; no employer-by-employer permission inferred.",
+      "basis_kind": "source_specific_API_permission_plus_narrow_public_fact_use_assessment",
+      "terms_url": "https://www.arbeitnow.com/terms",
+      "sections": [
+        "11 API",
+        "2 website Use License considered separately"
+      ],
+      "guide_source": "Official publisher Job Board API article search-index text; direct old blog route redirects,not treated as opened full article.",
+      "hosts": [
+        "www.arbeitnow.com"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        "/api/job-board-api"
+      ],
+      "purposes": {
+        "public_necessary_job_facts_and_provider_links": "allow",
+        "server_background_ingestion_normalised_snapshot": "allow",
+        "full_JD_or_third_party_prose_republication": "hold",
+        "third_party_feed_export_resale": "hold",
+        "external_applicant_AI_autoapply": "hold"
+      },
+      "general_terms_reconciliation": "Section11 recognises API permission and a backlink on the user's platform; official publisher presents job API for aggregators/side-project integration. Specific API purpose supports owned-platform necessary-fact use despite general section2 transitory website-material licence. This reconciliation is LEG interpretation,not a new express commercial/prose licence or warranty of upstream rights.",
+      "attribution": "Visible Jobs via Arbeitnow link to https://www.arbeitnow.com on each sourced result/detail and sources panel; preserve provider job URL as outbound landing link.",
+      "fields_additional": [
+        "slug",
+        "company_name",
+        "title",
+        "location",
+        "remote_as_explicit_provider_flag",
+        "job_types",
+        "created_at_with_source_semantics",
+        "url",
+        "source_tags_if_needed"
+      ],
+      "description": "May arrive transiently in JSON; discard unnecessary prose/contacts before disk/logs/public DTO. Deterministic extraction of explicit factual work-mode/location assertions allowed; retain evidence grade,not invented requirements. Full description public display not cleared.",
+      "refresh": {
+        "publisher_fixed_interval_not_verified": true,
+        "project_interval_seconds": 86400,
+        "project_max_without_success_seconds": 172800,
+        "controls": "Daily finite reconciliation;remove absent jobs only after complete successful snapshot. Known expiry/removal/revocation immediate. A30-day posting policy is not proof every API row is valid for30days."
+      },
+      "permission_revocable_at_any_time": true,
+      "no_key_needed": true,
+      "supply_cities_not_guaranteed": true
+    },
+    {
+      "source_id": "arbeitnow:gb:job-board-api",
+      "decision": "allow",
+      "operator_association": "Official https://www.arbeitnow.com/terms announcement links https://www.arbeitnow.co.uk; UK terms link back to Germany. A metadata-only HTML read of UK terms confirmed two exact hrefs https://www.arbeitnow.co.uk/api/job-board-api. UK about page identifies the same Arbeitnow brand/founder and UK launch. This establishes publisher association,not registry/title warranty.",
+      "association_evidence": "evidence/legal/PUBLIC-RELEASE_2026-10-31/arbeitnow-association.json",
+      "basis_kind": "same_provider_specific_API_permission_on_reviewed_UK_terms",
+      "terms_url": "https://www.arbeitnow.co.uk/terms",
+      "sections": [
+        "11 API",
+        "2 website Use License separately reconciled"
+      ],
+      "hosts": [
+        "www.arbeitnow.co.uk"
+      ],
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        "/api/job-board-api"
+      ],
+      "purposes": {
+        "public_necessary_job_facts_and_links": "allow",
+        "background_normalised_snapshot": "allow",
+        "full_JD_publication_or_syndication": "hold"
+      },
+      "conditions": "Same minimum facts,source-link,removal/rate/finite-run safeguards as DE. UK terms section11 repeats permission/backlink. Link back to Arbeitnow.com as expressly stated,optionally also UK source. UK feed is not proof every row has GB geography.",
+      "no_key_needed": true,
+      "project_refresh_seconds": 86400,
+      "project_max_without_success_seconds": 172800
+    }
+  ],
+  "runtime_conditions": [
+    "Bind actual source records and evidence hashes in public whitelist; no private grant flag relabelling.",
+    "Himalayas sanitised description allowed only on owned UI, no contact/applicant fields or third-party assets fetched from description.",
+    "No JobPosting JSON-LD/source bulk exports/third-party syndication for Himalayas. Conservative project export scope: user's notes/status/dates and source/apply references only; avoid a downloadable provider dataset or full JD. This does not claim the terms expressly prohibit every private personal tracker export.",
+    "Show source/date/mode;unknown mode/location excluded from explicit onsite/hybrid metrics,not hidden as zero supply.",
+    "Background scheduled provider refresh is permitted by this review within caps and actual provider limits. It is not the older one-off Scout24 budget or30min policy.",
+    "Revocation,actual403/401/captcha and source restrictions override last-good/public caches; on429 stop run and record quota/backoff before a later policy-compliant run.",
+    "All public operator/privacy/host facts and actual hosted CV/network/log tests still required before activating the public candidate."
+  ],
+  "review_controls": {
+    "weekly_review_by": "2026-11-06",
+    "note": "Project policy review date,not publisher licence expiry. Source113/11 grants have no fixed expiry stated here; revocation/changes apply. Do not expire every job after30min absent source/product reason."
+  },
+  "Human_minutes_now_for_anonymous_feeds": 0,
+  "fees_authorised": 0,
+  "new_agents": 0,
+  "scope_amendment": {
+    "FI_key_or_supply_is_release_blocker": false,
+    "no_further_FI_source_work": true,
+    "effective_utc": "2026-10-30T22:23:59.2471683Z",
+    "authority": "Latest Human instruction relayed by BOSS",
+    "cancelled_cities": [
+      {
+        "country": "FI",
+        "name": "Helsinki",
+        "status": "cancelled_history_only"
+      }
+    ],
+    "instruction": "Mannheim and Manchester only;Helsinki cancelled",
+    "history": "evidence/legal/PUBLIC-RELEASE_2026-10-31/history_before_two_city_scope/"
+  }
+}

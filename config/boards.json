@@ -1,0 +1,9 @@
+{
+  "boards": [
+    { "token": "monzo", "company": "Monzo" },
+    { "token": "celonis", "company": "Celonis" },
+    { "token": "getyourguide", "company": "GetYourGuide" },
+    { "token": "doctolib", "company": "Doctolib" },
+    { "token": "smartlyio", "company": "Smartly" }
+  ]
+}

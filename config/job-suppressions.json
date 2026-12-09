@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "ids": [
+    "greenhouse:global:bitwarden:7930504003",
+    "greenhouse:global:artefact:5444801002",
+    "greenhouse:global:artefact:5422084002",
+    "greenhouse:global:artefact:5444321002",
+    "greenhouse:global:artefact:8783804002",
+    "greenhouse:global:navvis:4539248101",
+    "greenhouse:global:navvis:4538678101",
+    "greenhouse:global:navvis:4538567101",
+    "greenhouse:global:navvis:4536438101",
+    "greenhouse:global:shifttechnology:6209107003"
+  ],
+  "note": "Immediate source_id, employer_id or canonical job_id suppression takes precedence over every saved generation. No candidate data.",
+  "reasons": {
+    "greenhouse:global:bitwarden:7930504003": {
+      "reason": "Known talent-pool / register-interest listing despite non-null internal_job_id",
+      "evidence": "evidence/legal/LEG-008_2026-10-22/source-policy.json#greenhouse:global:bitwarden",
+      "classification": "explicit-prospect"
+    },
+    "greenhouse:global:artefact:5444801002": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "b0fe1e95175ab271eae0afeb3ece162074bbd84d261c9fff243f9901edc4a254",
+      "validated_at": "2026-10-22T13:31:26.773Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:artefact:5422084002": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "b0fe1e95175ab271eae0afeb3ece162074bbd84d261c9fff243f9901edc4a254",
+      "validated_at": "2026-10-22T13:31:26.773Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:artefact:5444321002": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "b0fe1e95175ab271eae0afeb3ece162074bbd84d261c9fff243f9901edc4a254",
+      "validated_at": "2026-10-22T13:31:26.773Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:artefact:8783804002": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "5bf9a1c0bcf0dd5ef7244aa9ea827257b7ba1b858f2074eaafadf7d305344c8e",
+      "validated_at": "2026-10-22T13:31:26.773Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:navvis:4539248101": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "244b996376711d67f7429f8f8444197718c33de0d7168b76826f2cc16f2e0129",
+      "validated_at": "2026-10-22T13:31:26.918Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:navvis:4538678101": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "f4163c8567bd66c737743c85f55dcb2ac9447f81cc58fdb6b86af9df064071d2",
+      "validated_at": "2026-10-22T13:31:26.918Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:navvis:4538567101": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "d6068a97dfc01d306a767319b6680e11dab45ef44cc6fa4697adea55bc4c83d6",
+      "validated_at": "2026-10-22T13:31:26.918Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:navvis:4536438101": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "2bc2754178ad0189be9bfc6222970d7c8401e64a82845998f1f56fbe3bc25efb",
+      "validated_at": "2026-10-22T13:31:26.918Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    },
+    "greenhouse:global:shifttechnology:6209107003": {
+      "classification": "explicit-prospect",
+      "reason": "Explicit general-application / future-interest / talent-pool title; not a current named vacancy",
+      "title_sha256": "80cd56600dc826d77be3528bd399bdf1f9c23fbb27fa532a106190bce1077b03",
+      "validated_at": "2026-10-22T13:31:27.601Z",
+      "evidence": "ENG018 observed permitted current metadata; deterministic reviewed title rule"
+    }
+  }
+}

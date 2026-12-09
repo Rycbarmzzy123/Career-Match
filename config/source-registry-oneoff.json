@@ -1,0 +1,45 @@
+{
+  "source_policy_sha256": "a97ea58850ba7f60d07be90d445d2e86c77beb13e263d5f06b60102275475d3c",
+  "sources": [
+    {
+      "source_id": "official_html:scout24:career-jobs",
+      "ats": "official_html",
+      "instance": "scout24",
+      "slug": "career-jobs",
+      "employer_id": "employer:scout24",
+      "employer_name": "Scout24 SE",
+      "official_identity_urls": [
+        "https://www.scout24.com/en/career/",
+        "https://www.scout24.com/en/career/jobs"
+      ],
+      "identity_checked_at": "2026-10-29T19:28:33Z",
+      "seed_version": "LEG-DAX-SCOUT24-HTML-20261029",
+      "seed_license": "Source-specific private narrow factual-use assessment; no general content licence",
+      "use_status": "private_metadata_allowed",
+      "allowed_fields": [
+        "provider",
+        "board_token",
+        "post_id",
+        "internal_job_id_for_prospect_filter",
+        "employer_name",
+        "title",
+        "location_text",
+        "official_job_url",
+        "source_updated_at",
+        "fetched_at",
+        "validated_at",
+        "source_status",
+        "country_evidence",
+        "canonical_post_key"
+      ],
+      "enabled": true,
+      "policy_evidence": "docs/legal/DAX-SCOUT24_2026-10-29/SOURCE_POLICY.json",
+      "approved_job_hosts": [
+        "www.scout24.com"
+      ],
+      "refresh_seconds": 900,
+      "retention_seconds": 86400,
+      "identity_method": "Official corporate hub literal jobs link plus LEG exact-list identity observation"
+    }
+  ]
+}
