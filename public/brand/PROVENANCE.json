@@ -1,0 +1,35 @@
+{
+  "identity": "CareerMatch / Correspondence",
+  "approved_by": "Project owner: approve, 4 November 2026; recorded in ENG-LOGO-001 brief",
+  "source": "evidence/design/UX-LOGO-001_2026-11-04/v2/refined/",
+  "geometry_and_palette": "Copied unchanged",
+  "wordmark": "Outlined paths; no runtime font",
+  "font_licence": "FONT-LICENSE.txt",
+  "trademark_clearance": "Not performed",
+  "assets": [
+    {
+      "name": "icon.svg",
+      "sha256": "19e94c13af225276dd464a0b13acf6cc73673bc0f507a65f9c41dbd9fb8d94d7"
+    },
+    {
+      "name": "icon-dark.svg",
+      "sha256": "fab9a7b8aa2a8265ca43539ba04f5dc98a05190bc2d4bebf1e4b1e588d95ba2a"
+    },
+    {
+      "name": "icon-mono.svg",
+      "sha256": "4d6d3f150f00c5357039b1e778f31bf1630b297dedfa1727a9be78eac0facb9a"
+    },
+    {
+      "name": "lockup.svg",
+      "sha256": "ee218721ead10a5fc41d601a6f4d0c32e7a83a361fcc52bce857722c2bd4febf"
+    },
+    {
+      "name": "lockup-dark.svg",
+      "sha256": "2714431ab37ba489b6356364874baf1d0a6a556aa59a504e757d7a0661434081"
+    },
+    {
+      "name": "lockup-mono.svg",
+      "sha256": "b1c63fea8c81dcecf78f74f7aa8afb98576c42647819d770adefc6e37cea9108"
+    }
+  ]
+}
