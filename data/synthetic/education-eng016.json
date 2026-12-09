@@ -1,0 +1,14 @@
+{
+  "notice":"[SYNTHETIC] All institutions, qualifications and histories are fictional test cases. No participant evidence or accreditation claim.",
+  "cases":[
+    {"id":"punctuated_swap","text":"EDUCATION\nM.Sc. Management | Uni Beispiel | 10/2024–heute","expected":[{"school":"Uni Beispiel","qualification":"M.Sc. Management","start":"10/2024","end":"","ongoing":true}]},
+    {"id":"german_separate_lines","text":"Studium\nFH Beispielstadt\nB.Sc. Informatik\n10/2018 - 09/2022\nGPA: 1.8 / 5.0\nModule: Statistik | Datenbanken","expected":[{"school":"FH Beispielstadt","qualification":"B.Sc. Informatik","start":"10/2018","end":"09/2022","ongoing":false,"gpa":"1.8 / 5.0","courses":"Statistik | Datenbanken"}]},
+    {"id":"chinese_headings","text":"教育背景\n示例大学\n计算机科学硕士\n2024年–至今\n主修课程：统计学、数据库","expected":[{"school":"示例大学","qualification":"计算机科学硕士","start":"2024年","end":"","ongoing":true,"courses":"统计学、数据库"}]},
+    {"id":"gpa_pipe_not_entry","text":"EDUCATION\nGPA: 3.8 | 4.0\nModules: Statistics | Finance\nMajor: Economics\nBerlin | 2024\nEnglish | C1","expected":[]},
+    {"id":"multi_entry_association","text":"EDUCATION\nUni Beispiel\nM.Sc. Finance\n10/2024–heute\nGPA: 1.3 | 5.0\nCourses: Valuation | Statistics\nFH Beispielstadt\nB.Sc. Economics\n10/2019–09/2023\nGPA: 2.1 | 5.0\nCourses: Accounting | Economics\nEXPERIENCE\nResearch assistant | University Example | Oct 2023 - Present\nSupported a teaching project.","expected":[{"school":"Uni Beispiel","qualification":"M.Sc. Finance","start":"10/2024","end":"","ongoing":true,"gpa":"1.3 | 5.0","courses":"Valuation | Statistics"},{"school":"FH Beispielstadt","qualification":"B.Sc. Economics","start":"10/2019","end":"09/2023","ongoing":false,"gpa":"2.1 | 5.0","courses":"Accounting | Economics"}]},
+    {"id":"comma_and_dash","text":"Education\nUniversity of Applied Sciences Example, M.Eng. Systems Engineering, 2020–2022\nB.A. Design - Hochschule Beispiel-West - 2016–2020","expected":[{"school":"University of Applied Sciences Example","qualification":"M.Eng. Systems Engineering","start":"2020","end":"2022"},{"school":"Hochschule Beispiel-West","qualification":"B.A. Design","start":"2016","end":"2020"}]},
+    {"id":"explicit_fields","text":"School: Example Learning Centre\nDegree / Qualification: Certificate in Data Literacy\nDates: 2022–2023\n课程：基础统计\n语言能力\n中文母语","expected":[{"school":"Example Learning Centre","qualification":"Certificate in Data Literacy","start":"2022","end":"2023","courses":"基础统计"}]},
+    {"id":"ambiguous_school_blank","text":"EDUCATION\nM.Sc. Statistics | Example Organisation | 2020–2022\nMajor: Statistics","expected":[{"school":"","qualification":"M.Sc. Statistics","start":"2020","end":"2022"}]},
+    {"id":"experience_not_education","text":"WORK EXPERIENCE\nResearch assistant | Technische Universität Example | 2020–2022\nFH methods team, community projects.\nLANGUAGES\nGerman B1","expected":[]}
+  ]
+}
